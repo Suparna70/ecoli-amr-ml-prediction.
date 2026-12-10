@@ -1,0 +1,37 @@
+Antibiotic,Removal_rule,Genes_removed,Genes_selected,Model,AUC,Sensitivity,Specificity,Accuracy,F1,RF_top5_features
+CIP,none (baseline),0,49,Logistic Regression,0.92369,0.891473,0.803097,0.822719,0.690691,
+CIP,none (baseline),0,49,Random Forest,0.953325,0.899225,0.869469,0.876076,0.763158,"repE, chpS, group_4463, cat, vapC_2"
+CIP,none (baseline),0,49,Gradient Boosting,0.946414,0.883721,0.882743,0.88296,0.77027,
+CIP,|phi|>=0.5,295,48,Logistic Regression,0.919025,0.852713,0.865044,0.862306,0.733333,
+CIP,|phi|>=0.5,295,48,Random Forest,0.955435,0.906977,0.891593,0.895009,0.79322,"repE, chpS, cat, group_984, vapC_2"
+CIP,|phi|>=0.5,295,48,Gradient Boosting,0.942658,0.914729,0.840708,0.857143,0.739812,
+CIP,|phi|>=0.7 (primary),129,51,Logistic Regression,0.928029,0.883721,0.860619,0.865749,0.745098,
+CIP,|phi|>=0.7 (primary),129,51,Random Forest,0.958196,0.930233,0.831858,0.853701,0.738462,"chpS, repE, cat, group_11106, group_984"
+CIP,|phi|>=0.7 (primary),129,51,Gradient Boosting,0.952056,0.891473,0.884956,0.886403,0.777027,
+CIP,|phi|>=0.9,44,49,Logistic Regression,0.923415,0.891473,0.811947,0.829604,0.699088,
+CIP,|phi|>=0.9,44,49,Random Forest,0.955126,0.883721,0.867257,0.870912,0.752475,"repE, chpS, group_4463, cat, group_11106"
+CIP,|phi|>=0.9,44,49,Gradient Boosting,0.94445,0.883721,0.876106,0.877797,0.762542,
+AMP,none (baseline),0,58,Logistic Regression,0.942791,0.883598,0.875,0.881423,0.917582,
+AMP,none (baseline),0,58,Random Forest,0.937583,0.851852,0.828125,0.84585,0.891967,"bla, merR, tnpR, intI, folP2"
+AMP,none (baseline),0,58,Gradient Boosting,0.947627,0.878307,0.84375,0.869565,0.909589,
+AMP,|phi|>=0.5,270,58,Logistic Regression,0.942791,0.883598,0.875,0.881423,0.917582,
+AMP,|phi|>=0.5,270,58,Random Forest,0.936508,0.851852,0.828125,0.84585,0.891967,"bla, merR, tnpR, folP2, intI"
+AMP,|phi|>=0.5,270,58,Gradient Boosting,0.947627,0.878307,0.84375,0.869565,0.909589,
+AMP,|phi|>=0.7 (primary),120,58,Logistic Regression,0.942791,0.873016,0.890625,0.87747,0.914127,
+AMP,|phi|>=0.7 (primary),120,58,Random Forest,0.93378,0.851852,0.875,0.857708,0.899441,"bla, merR, tnpR, folP2, intI"
+AMP,|phi|>=0.7 (primary),120,58,Gradient Boosting,0.946925,0.883598,0.828125,0.869565,0.910082,
+AMP,|phi|>=0.9,18,58,Logistic Regression,0.942791,0.883598,0.875,0.881423,0.917582,
+AMP,|phi|>=0.9,18,58,Random Forest,0.937665,0.862434,0.859375,0.86166,0.903047,"bla, merR, tnpR, folP2, intI"
+AMP,|phi|>=0.9,18,58,Gradient Boosting,0.947627,0.878307,0.84375,0.869565,0.909589,
+GEN,none (baseline),0,47,Logistic Regression,0.951435,0.835294,0.961694,0.943201,0.811429,
+GEN,none (baseline),0,47,Random Forest,0.95899,0.870588,0.949597,0.938038,0.804348,"aac3-VI, tmrB, group_17191, group_2588, group_17190"
+GEN,none (baseline),0,47,Gradient Boosting,0.95746,0.858824,0.971774,0.95525,0.848837,
+GEN,|phi|>=0.5,301,42,Logistic Regression,0.953451,0.847059,0.943548,0.929432,0.778378,
+GEN,|phi|>=0.5,301,42,Random Forest,0.964125,0.847059,0.983871,0.963855,0.872727,"aac3-VI, tmrB, group_17191, group_17190, group_2588"
+GEN,|phi|>=0.5,301,42,Gradient Boosting,0.963259,0.858824,0.983871,0.965577,0.879518,
+GEN,|phi|>=0.7 (primary),138,47,Logistic Regression,0.951435,0.835294,0.961694,0.943201,0.811429,
+GEN,|phi|>=0.7 (primary),138,47,Random Forest,0.95899,0.870588,0.949597,0.938038,0.804348,"aac3-VI, tmrB, group_17191, group_2588, group_17190"
+GEN,|phi|>=0.7 (primary),138,47,Gradient Boosting,0.95746,0.858824,0.971774,0.95525,0.848837,
+GEN,|phi|>=0.9,60,47,Logistic Regression,0.951435,0.835294,0.961694,0.943201,0.811429,
+GEN,|phi|>=0.9,60,47,Random Forest,0.95899,0.870588,0.949597,0.938038,0.804348,"aac3-VI, tmrB, group_17191, group_2588, group_17190"
+GEN,|phi|>=0.9,60,47,Gradient Boosting,0.95746,0.858824,0.971774,0.95525,0.848837,

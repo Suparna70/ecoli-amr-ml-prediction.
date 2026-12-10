@@ -1,0 +1,37 @@
+Antibiotic,Scenario,Eval_set,Model,n_eval,n_resistant,AUC,Sensitivity,Specificity,Accuracy,F1,Distinct_gene_patterns_in_test
+CIP,random 70:30 split,all test,Logistic Regression,581,129,0.92369,0.891473,0.803097,0.822719,0.690691,
+CIP,random 70:30 split,ST131 only,Logistic Regression,78,54,0.89429,1.0,0.666667,0.897436,0.931034,
+CIP,random 70:30 split,non-ST131 only,Logistic Regression,503,75,0.881417,0.813333,0.810748,0.811133,0.562212,
+CIP,random 70:30 split,all test,Random Forest,581,129,0.953325,0.899225,0.869469,0.876076,0.763158,
+CIP,random 70:30 split,ST131 only,Random Forest,78,54,0.972222,1.0,0.833333,0.948718,0.964286,
+CIP,random 70:30 split,non-ST131 only,Random Forest,503,75,0.926402,0.826667,0.871495,0.864811,0.645833,
+CIP,random 70:30 split,all test,Gradient Boosting,581,129,0.946414,0.883721,0.882743,0.88296,0.77027,
+CIP,random 70:30 split,ST131 only,Gradient Boosting,78,54,0.959105,1.0,0.875,0.961538,0.972973,
+CIP,random 70:30 split,non-ST131 only,Gradient Boosting,503,75,0.916994,0.8,0.883178,0.870775,0.648649,
+CIP,leave-ST131-out,ST131 only,Logistic Regression,272,193,0.754739,0.901554,0.594937,0.8125,0.87218,4.0
+CIP,leave-ST131-out,ST131 only,Random Forest,272,193,0.754739,0.927461,0.56962,0.823529,0.881773,4.0
+CIP,leave-ST131-out,ST131 only,Gradient Boosting,272,193,0.754673,0.911917,0.582278,0.816176,0.875622,4.0
+AMP,random 70:30 split,all test,Logistic Regression,253,189,0.942791,0.883598,0.875,0.881423,0.917582,
+AMP,random 70:30 split,ST131 only,Logistic Regression,51,46,0.965217,0.934783,1.0,0.941176,0.966292,
+AMP,random 70:30 split,non-ST131 only,Logistic Regression,202,143,0.936944,0.867133,0.864407,0.866337,0.901818,
+AMP,random 70:30 split,all test,Random Forest,253,189,0.937583,0.851852,0.828125,0.84585,0.891967,
+AMP,random 70:30 split,ST131 only,Random Forest,51,46,0.93913,0.891304,0.6,0.862745,0.921348,
+AMP,random 70:30 split,non-ST131 only,Random Forest,202,143,0.930722,0.839161,0.847458,0.841584,0.882353,
+AMP,random 70:30 split,all test,Gradient Boosting,253,189,0.947627,0.878307,0.84375,0.869565,0.909589,
+AMP,random 70:30 split,ST131 only,Gradient Boosting,51,46,0.973913,0.934783,0.8,0.921569,0.955556,
+AMP,random 70:30 split,non-ST131 only,Gradient Boosting,202,143,0.937004,0.86014,0.847458,0.856436,0.894545,
+AMP,leave-ST131-out,ST131 only,Logistic Regression,126,111,0.93964,0.693694,0.933333,0.722222,0.814815,57.0
+AMP,leave-ST131-out,ST131 only,Random Forest,126,111,0.942643,0.801802,0.933333,0.81746,0.885572,57.0
+AMP,leave-ST131-out,ST131 only,Gradient Boosting,126,111,0.933033,0.603604,0.933333,0.642857,0.748603,57.0
+GEN,random 70:30 split,all test,Logistic Regression,581,85,0.951435,0.835294,0.961694,0.943201,0.811429,
+GEN,random 70:30 split,ST131 only,Logistic Regression,66,16,0.90375,0.75,0.98,0.924242,0.827586,
+GEN,random 70:30 split,non-ST131 only,Logistic Regression,515,69,0.954101,0.855072,0.959641,0.945631,0.808219,
+GEN,random 70:30 split,all test,Random Forest,581,85,0.95899,0.870588,0.949597,0.938038,0.804348,
+GEN,random 70:30 split,ST131 only,Random Forest,66,16,0.95375,0.8125,0.98,0.939394,0.866667,
+GEN,random 70:30 split,non-ST131 only,Random Forest,515,69,0.959463,0.884058,0.946188,0.937864,0.792208,
+GEN,random 70:30 split,all test,Gradient Boosting,581,85,0.95746,0.858824,0.971774,0.95525,0.848837,
+GEN,random 70:30 split,ST131 only,Gradient Boosting,66,16,0.955625,0.8125,0.96,0.924242,0.83871,
+GEN,random 70:30 split,non-ST131 only,Gradient Boosting,515,69,0.958049,0.869565,0.973094,0.959223,0.851064,
+GEN,leave-ST131-out,ST131 only,Logistic Regression,272,77,0.91322,0.844156,0.825641,0.830882,0.738636,27.0
+GEN,leave-ST131-out,ST131 only,Random Forest,272,77,0.918082,0.974026,0.410256,0.569853,0.561798,27.0
+GEN,leave-ST131-out,ST131 only,Gradient Boosting,272,77,0.917816,0.974026,0.410256,0.569853,0.561798,27.0

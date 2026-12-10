@@ -1,0 +1,7 @@
+Antibiotic,Condition,Genes_removed,Genes_selected,Model,AUC,Sensitivity,Specificity,Accuracy,F1,Grouped_CV_mean_AUC,Grouped_CV_SD_AUC,RF_top5_features
+CIP,none (baseline),0,49,Logistic Regression,0.92369,0.891473,0.803097,0.822719,0.690691,0.798009,0.15624,
+CIP,none (baseline),0,49,Random Forest,0.953325,0.899225,0.869469,0.876076,0.763158,0.838089,0.092185,"repE, chpS, group_4463, cat, vapC_2"
+CIP,none (baseline),0,49,Gradient Boosting,0.946414,0.883721,0.882743,0.88296,0.77027,0.826199,0.132057,
+CIP,named genes removed,11,48,Logistic Regression,0.933011,0.860465,0.896018,0.888124,0.773519,0.759161,0.139158,
+CIP,named genes removed,11,48,Random Forest,0.93753,0.837209,0.902655,0.888124,0.768683,0.814527,0.085813,"group_984, group_11182, group_2875, group_4463, group_11106"
+CIP,named genes removed,11,48,Gradient Boosting,0.939983,0.837209,0.920354,0.901893,0.791209,0.796892,0.11968,

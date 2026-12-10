@@ -1,0 +1,67 @@
+Antibiotic,Selection,Scheme,Model,Genes_used,AUC
+CIP,top 50 then filter,random split,Logistic Regression,26,0.917884
+CIP,top 50 then filter,random split,Random Forest,26,0.947297
+CIP,top 50 then filter,random split,Gradient Boosting,26,0.937504
+CIP,top 50 then filter,trained without ST131,Logistic Regression,35,0.754739
+CIP,top 50 then filter,trained without ST131,Random Forest,35,0.741752
+CIP,top 50 then filter,trained without ST131,Gradient Boosting,35,0.746737
+CIP,top 100 then filter,random split,Logistic Regression,49,0.92369
+CIP,top 100 then filter,random split,Random Forest,49,0.953325
+CIP,top 100 then filter,random split,Gradient Boosting,49,0.946414
+CIP,top 100 then filter,trained without ST131,Logistic Regression,64,0.754739
+CIP,top 100 then filter,trained without ST131,Random Forest,64,0.754739
+CIP,top 100 then filter,trained without ST131,Gradient Boosting,64,0.754673
+CIP,top 200 then filter,random split,Logistic Regression,135,0.932574
+CIP,top 200 then filter,random split,Random Forest,135,0.958745
+CIP,top 200 then filter,random split,Gradient Boosting,135,0.943961
+CIP,top 200 then filter,trained without ST131,Logistic Regression,113,0.850003
+CIP,top 200 then filter,trained without ST131,Random Forest,113,0.903883
+CIP,top 200 then filter,trained without ST131,Gradient Boosting,113,0.884567
+CIP,no pre-filter (all genes),random split,Logistic Regression,17198,0.9533
+CIP,no pre-filter (all genes),random split,Random Forest,17198,0.965554
+CIP,no pre-filter (all genes),trained without ST131,Logistic Regression,17198,0.862006
+CIP,no pre-filter (all genes),trained without ST131,Random Forest,17198,0.873319
+AMP,top 50 then filter,random split,Logistic Regression,32,0.940807
+AMP,top 50 then filter,random split,Random Forest,32,0.932788
+AMP,top 50 then filter,random split,Gradient Boosting,32,0.937996
+AMP,top 50 then filter,trained without ST131,Logistic Regression,36,0.942042
+AMP,top 50 then filter,trained without ST131,Random Forest,36,0.946847
+AMP,top 50 then filter,trained without ST131,Gradient Boosting,36,0.927628
+AMP,top 100 then filter,random split,Logistic Regression,58,0.942791
+AMP,top 100 then filter,random split,Random Forest,58,0.937583
+AMP,top 100 then filter,random split,Gradient Boosting,58,0.947627
+AMP,top 100 then filter,trained without ST131,Logistic Regression,73,0.93964
+AMP,top 100 then filter,trained without ST131,Random Forest,73,0.942643
+AMP,top 100 then filter,trained without ST131,Gradient Boosting,73,0.933033
+AMP,top 200 then filter,random split,Logistic Regression,129,0.942006
+AMP,top 200 then filter,random split,Random Forest,129,0.916708
+AMP,top 200 then filter,random split,Gradient Boosting,129,0.944775
+AMP,top 200 then filter,trained without ST131,Logistic Regression,117,0.94024
+AMP,top 200 then filter,trained without ST131,Random Forest,117,0.951652
+AMP,top 200 then filter,trained without ST131,Gradient Boosting,117,0.937838
+AMP,no pre-filter (all genes),random split,Logistic Regression,17198,0.875413
+AMP,no pre-filter (all genes),random split,Random Forest,17198,0.856151
+AMP,no pre-filter (all genes),trained without ST131,Logistic Regression,17198,0.906907
+AMP,no pre-filter (all genes),trained without ST131,Random Forest,17198,0.933934
+GEN,top 50 then filter,random split,Logistic Regression,19,0.952645
+GEN,top 50 then filter,random split,Random Forest,19,0.951364
+GEN,top 50 then filter,random split,Gradient Boosting,19,0.952621
+GEN,top 50 then filter,trained without ST131,Logistic Regression,41,0.913953
+GEN,top 50 then filter,trained without ST131,Random Forest,41,0.917816
+GEN,top 50 then filter,trained without ST131,Gradient Boosting,41,0.921479
+GEN,top 100 then filter,random split,Logistic Regression,47,0.951435
+GEN,top 100 then filter,random split,Random Forest,47,0.95899
+GEN,top 100 then filter,random split,Gradient Boosting,47,0.95746
+GEN,top 100 then filter,trained without ST131,Logistic Regression,64,0.91322
+GEN,top 100 then filter,trained without ST131,Random Forest,64,0.918082
+GEN,top 100 then filter,trained without ST131,Gradient Boosting,64,0.917816
+GEN,top 200 then filter,random split,Logistic Regression,83,0.95912
+GEN,top 200 then filter,random split,Random Forest,83,0.960638
+GEN,top 200 then filter,random split,Gradient Boosting,83,0.954779
+GEN,top 200 then filter,trained without ST131,Logistic Regression,109,0.916817
+GEN,top 200 then filter,trained without ST131,Random Forest,109,0.895171
+GEN,top 200 then filter,trained without ST131,Gradient Boosting,109,0.926773
+GEN,no pre-filter (all genes),random split,Logistic Regression,17198,0.958136
+GEN,no pre-filter (all genes),random split,Random Forest,17198,0.952194
+GEN,no pre-filter (all genes),trained without ST131,Logistic Regression,17198,0.862537
+GEN,no pre-filter (all genes),trained without ST131,Random Forest,17198,0.89324

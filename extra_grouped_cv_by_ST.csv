@@ -1,0 +1,10 @@
+Antibiotic,Model,Mean_fold_AUC,SD_fold_AUC,Pooled_AUC
+CIP,Logistic Regression,0.798009,0.15624,0.773312
+CIP,Random Forest,0.838089,0.092185,0.892814
+CIP,Gradient Boosting,0.826199,0.132057,0.889803
+AMP,Logistic Regression,0.920269,0.01996,0.924543
+AMP,Random Forest,0.909373,0.029938,0.913692
+AMP,Gradient Boosting,0.91142,0.019746,0.917974
+GEN,Logistic Regression,0.940956,0.011823,0.944212
+GEN,Random Forest,0.945524,0.017713,0.952578
+GEN,Gradient Boosting,0.94351,0.019902,0.942925

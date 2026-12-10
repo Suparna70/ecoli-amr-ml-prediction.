@@ -1,0 +1,100 @@
+Antibiotic,Held_out_ST,Model,n,n_resistant,Evaluable,AUC
+CIP,131,Logistic Regression,272,193,True,0.754739
+CIP,131,Random Forest,272,193,True,0.754739
+CIP,131,Gradient Boosting,272,193,True,0.754673
+CIP,73,Logistic Regression,271,4,False,
+CIP,73,Random Forest,271,4,False,
+CIP,73,Gradient Boosting,271,4,False,
+CIP,95,Logistic Regression,164,4,False,
+CIP,95,Random Forest,164,4,False,
+CIP,95,Gradient Boosting,164,4,False,
+CIP,69,Logistic Regression,100,8,False,
+CIP,69,Random Forest,100,8,False,
+CIP,69,Gradient Boosting,100,8,False,
+CIP,12,Logistic Regression,78,1,False,
+CIP,12,Random Forest,78,1,False,
+CIP,12,Gradient Boosting,78,1,False,
+CIP,10,Logistic Regression,67,13,True,0.848291
+CIP,10,Random Forest,67,13,True,0.849715
+CIP,10,Gradient Boosting,67,13,True,0.826923
+CIP,127,Logistic Regression,47,2,False,
+CIP,127,Random Forest,47,2,False,
+CIP,127,Gradient Boosting,47,2,False,
+CIP,38,Logistic Regression,45,6,False,
+CIP,38,Random Forest,45,6,False,
+CIP,38,Gradient Boosting,45,6,False,
+CIP,405,Logistic Regression,39,21,True,0.965608
+CIP,405,Random Forest,39,21,True,0.965608
+CIP,405,Gradient Boosting,39,21,True,0.97619
+CIP,393,Logistic Regression,33,27,False,
+CIP,393,Random Forest,33,27,False,
+CIP,393,Gradient Boosting,33,27,False,
+CIP,pooled top 10,Logistic Regression,1116,279,True,0.893687
+CIP,pooled top 10,Random Forest,1116,279,True,0.919824
+CIP,pooled top 10,Gradient Boosting,1116,279,True,0.916252
+AMP,131,Logistic Regression,126,111,True,0.93964
+AMP,131,Random Forest,126,111,True,0.942643
+AMP,131,Gradient Boosting,126,111,True,0.933033
+AMP,73,Logistic Regression,76,46,True,0.82971
+AMP,73,Random Forest,76,46,True,0.84529
+AMP,73,Gradient Boosting,76,46,True,0.862319
+AMP,95,Logistic Regression,51,28,True,0.949534
+AMP,95,Random Forest,51,28,True,0.924689
+AMP,95,Gradient Boosting,51,28,True,0.938665
+AMP,69,Logistic Regression,48,41,False,
+AMP,69,Random Forest,48,41,False,
+AMP,69,Gradient Boosting,48,41,False,
+AMP,10,Logistic Regression,36,27,False,
+AMP,10,Random Forest,36,27,False,
+AMP,10,Gradient Boosting,36,27,False,
+AMP,38,Logistic Regression,26,26,False,
+AMP,38,Random Forest,26,26,False,
+AMP,38,Gradient Boosting,26,26,False,
+AMP,12,Logistic Regression,22,16,False,
+AMP,12,Random Forest,22,16,False,
+AMP,12,Gradient Boosting,22,16,False,
+AMP,127,Logistic Regression,18,8,False,
+AMP,127,Random Forest,18,8,False,
+AMP,127,Gradient Boosting,18,8,False,
+AMP,405,Logistic Regression,18,16,False,
+AMP,405,Random Forest,18,16,False,
+AMP,405,Gradient Boosting,18,16,False,
+AMP,648,Logistic Regression,16,16,False,
+AMP,648,Random Forest,16,16,False,
+AMP,648,Gradient Boosting,16,16,False,
+AMP,pooled top 10,Logistic Regression,437,335,True,0.939113
+AMP,pooled top 10,Random Forest,437,335,True,0.935075
+AMP,pooled top 10,Gradient Boosting,437,335,True,0.944527
+GEN,131,Logistic Regression,272,77,True,0.91322
+GEN,131,Random Forest,272,77,True,0.918082
+GEN,131,Gradient Boosting,272,77,True,0.917816
+GEN,73,Logistic Regression,271,3,False,
+GEN,73,Random Forest,271,3,False,
+GEN,73,Gradient Boosting,271,3,False,
+GEN,95,Logistic Regression,164,3,False,
+GEN,95,Random Forest,164,3,False,
+GEN,95,Gradient Boosting,164,3,False,
+GEN,69,Logistic Regression,100,7,False,
+GEN,69,Random Forest,100,7,False,
+GEN,69,Gradient Boosting,100,7,False,
+GEN,12,Logistic Regression,78,5,False,
+GEN,12,Random Forest,78,5,False,
+GEN,12,Gradient Boosting,78,5,False,
+GEN,10,Logistic Regression,67,12,True,0.970455
+GEN,10,Random Forest,67,12,True,0.982576
+GEN,10,Gradient Boosting,67,12,True,0.960606
+GEN,127,Logistic Regression,47,2,False,
+GEN,127,Random Forest,47,2,False,
+GEN,127,Gradient Boosting,47,2,False,
+GEN,38,Logistic Regression,45,10,True,0.965714
+GEN,38,Random Forest,45,10,True,0.957143
+GEN,38,Gradient Boosting,45,10,True,0.965714
+GEN,405,Logistic Regression,39,12,True,0.87963
+GEN,405,Random Forest,39,12,True,0.938272
+GEN,405,Gradient Boosting,39,12,True,0.904321
+GEN,393,Logistic Regression,33,3,False,
+GEN,393,Random Forest,33,3,False,
+GEN,393,Gradient Boosting,33,3,False,
+GEN,pooled top 10,Logistic Regression,1116,134,True,0.925115
+GEN,pooled top 10,Random Forest,1116,134,True,0.950071
+GEN,pooled top 10,Gradient Boosting,1116,134,True,0.937886
